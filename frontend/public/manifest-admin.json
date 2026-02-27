@@ -1,0 +1,33 @@
+{
+  "name": "AskFix Admin - System Management",
+  "short_name": "AskFix Admin",
+  "description": "Oversee all operations, manage bookings, and assign technicians",
+  "start_url": "/?mode=admin",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/generated/admin-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/generated/admin-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "/assets/generated/mobile-booking.dim_300x600.jpg",
+      "sizes": "300x600",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    }
+  ]
+}

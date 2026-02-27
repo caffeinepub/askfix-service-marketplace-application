@@ -1,0 +1,23 @@
+{
+  "frontend/src/App.tsx": "Main application component with app mode selection (customer/technician/admin), routing including new downloads page, authentication flow, role-based view management, and dynamic theme application via data-app-mode attribute for synchronized state across all three app types.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including approval management (isCallerApproved, listApprovals, setApproval), admin checks, provider profiles, services, and bookings with auto-refresh intervals for real-time synchronization.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with app mode-specific branding, icons, navigation items including downloads link, app switching functionality, and mobile menu support.",
+  "frontend/src/components/Footer.tsx": "Footer component with app mode-specific branding and attribution link to caffeine.ai.",
+  "frontend/src/components/UserProfileSetup.tsx": "Profile setup form for new users to enter their contact information and address.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with app-specific download instructions, hero section, service categories, and features showcase optimized for mobile devices with copy-to-clipboard functionality for PWA installation links.",
+  "frontend/src/pages/ServiceCategoryPage.tsx": "Category-specific page displaying available services and technicians filtered by the updated six service categories with booking functionality.",
+  "frontend/src/pages/BookingsPage.tsx": "User bookings dashboard with tabs for upcoming, in-progress, and completed bookings, plus provider registration option.",
+  "frontend/src/pages/ProviderPortalPage.tsx": "Service provider dashboard showing approval status with pending approval screen for unapproved providers, job statistics, and booking management with status updates for approved providers only.",
+  "frontend/src/components/BookingDialog.tsx": "Modal dialog for booking a service with date selection and provider/service details.",
+  "frontend/src/components/ProviderRegistrationDialog.tsx": "Provider registration form with approval notice alert informing users their application requires admin review before they can receive bookings and access full provider features.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring three distinct color themes - blue for customer app, orange for technician app, and purple for admin app, with support for both light and dark modes.",
+  "frontend/public/manifest.json": "PWA manifest file defining app metadata, icons, and display settings for installable web app on Android devices.",
+  "frontend/index.html": "HTML entry point with dynamic manifest, icon, and theme color loading based on app mode URL parameter, supporting PWA installation for all three distinct app variants.",
+  "frontend/src/components/InstallPrompt.tsx": "PWA installation prompt component that detects install capability and shows app mode-specific installation prompts with dismissible UI.",
+  "frontend/src/components/AppSelector.tsx": "Initial app selection screen allowing users to choose between Customer, Technician, or Admin app modes with distinct branding and feature descriptions for each.",
+  "frontend/src/pages/AdminPortalPage.tsx": "Admin dashboard with provider approval management section, real-time booking monitoring, service lead tracking, and system statistics with tabs for pending/approved/rejected providers and approve/reject actions.",
+  "frontend/public/manifest-customer.json": "PWA manifest for Customer app with blue theme (#3b82f6), customer-specific branding, and customer app icon.",
+  "frontend/public/manifest-technician.json": "PWA manifest for Technician app with orange theme (#f97316), technician-specific branding, and technician app icon.",
+  "frontend/public/manifest-admin.json": "PWA manifest for Admin app with purple theme (#8b5cf6), admin-specific branding, and admin app icon.",
+  "frontend/src/pages/DownloadsPage.tsx": "Dedicated downloads page displaying all three AskFix apps (Customer, Technician, Admin) with installation instructions, feature lists, download links, and technical details about the synchronized backend system."
+}

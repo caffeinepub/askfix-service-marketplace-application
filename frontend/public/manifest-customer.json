@@ -1,0 +1,33 @@
+{
+  "name": "AskFix Customer - Service Marketplace",
+  "short_name": "AskFix Customer",
+  "description": "Browse and book trusted local technicians for home appliance repair and maintenance",
+  "start_url": "/?mode=customer",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/generated/customer-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/generated/customer-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["utilities", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "/assets/generated/mobile-booking.dim_300x600.jpg",
+      "sizes": "300x600",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    }
+  ]
+}

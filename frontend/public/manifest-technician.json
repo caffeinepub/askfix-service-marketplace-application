@@ -1,0 +1,33 @@
+{
+  "name": "AskFix Technician - Job Management",
+  "short_name": "AskFix Technician",
+  "description": "Manage your service jobs, update status, and track assignments",
+  "start_url": "/?mode=technician",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/generated/technician-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/generated/technician-app-icon.dim_200x200.png",
+      "sizes": "200x200",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "/assets/generated/mobile-booking.dim_300x600.jpg",
+      "sizes": "300x600",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    }
+  ]
+}

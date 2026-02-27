@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <meta charset='UTF-8' />
+        <meta name='viewport' content='width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes' />
+        <meta name='description' content='AskFix - Connect with trusted local technicians for home appliance repair and maintenance services' />
+        <meta name='theme-color' content='#3b82f6' id='theme-color-meta' />
+        <meta name='mobile-web-app-capable' content='yes' />
+        <meta name='apple-mobile-web-app-capable' content='yes' />
+        <meta name='apple-mobile-web-app-status-bar-style' content='default' />
+        <meta name='apple-mobile-web-app-title' content='AskFix' />
+        
+        <!-- PWA Manifests - Dynamic loading based on mode -->
+        <link rel='manifest' href='/manifest.json' id='manifest-link' />
+        
+        <!-- Favicon and Icons - Dynamic loading based on mode -->
+        <link rel='icon' type='image/png' href='/assets/generated/askfix-logo-transparent.dim_200x200.png' id='favicon-link' />
+        <link rel='apple-touch-icon' href='/assets/generated/askfix-logo-transparent.dim_200x200.png' id='apple-icon-link' />
+        
+        <title>AskFix - Service Marketplace</title>
+        
+        <script>
+          // Dynamically set manifest, icons, and theme based on URL parameter
+          (function() {
+            const params = new URLSearchParams(window.location.search);
+            const mode = params.get('mode');
+            const manifestLink = document.getElementById('manifest-link');
+            const faviconLink = document.getElementById('favicon-link');
+            const appleIconLink = document.getElementById('apple-icon-link');
+            const themeColorMeta = document.getElementById('theme-color-meta');
+            
+            if (mode === 'customer') {
+              manifestLink.href = '/manifest-customer.json';
+              faviconLink.href = '/assets/generated/customer-app-icon.dim_200x200.png';
+              appleIconLink.href = '/assets/generated/customer-app-icon.dim_200x200.png';
+              themeColorMeta.content = '#3b82f6';
+              document.title = 'AskFix Customer';
+            } else if (mode === 'technician') {
+              manifestLink.href = '/manifest-technician.json';
+              faviconLink.href = '/assets/generated/technician-app-icon.dim_200x200.png';
+              appleIconLink.href = '/assets/generated/technician-app-icon.dim_200x200.png';
+              themeColorMeta.content = '#f97316';
+              document.title = 'AskFix Technician';
+            } else if (mode === 'admin') {
+              manifestLink.href = '/manifest-admin.json';
+              faviconLink.href = '/assets/generated/admin-app-icon.dim_200x200.png';
+              appleIconLink.href = '/assets/generated/admin-app-icon.dim_200x200.png';
+              themeColorMeta.content = '#8b5cf6';
+              document.title = 'AskFix Admin';
+            }
+          })();
+        </script>
+    </head>
+    <body>
+        <div id='root'></div>
+        <script type='module' src='/src/main.tsx'></script>
+    </body>
+</html>
